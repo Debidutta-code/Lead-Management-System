@@ -1,0 +1,17 @@
+{
+  "node": {
+    "40807588d9b44e78374c87cf367b7a62c95c513f56": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CD3V%5C%5CDesktop%5C%5CThe%20Average%20Guy%5C%5Cclient%5C%5Csrc%5C%5Capp%5C%5Cactions%5C%5Cappointment.ts%22%2C%5B%5B%2240807588d9b44e78374c87cf367b7a62c95c513f56%22%2C%22submitAppointment%22%5D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "iiiDJYOx6OJfox6MGiKMG5jXLlOy16q9LqIj3btAJ60="
+}
